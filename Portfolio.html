@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f9f9f9; color: #333; }
+    header { background: #222; color: #fff; padding: 20px; text-align: center; }
+    header h1 { font-size: 2rem; }
+    header p { font-size: 1.1rem; color: #aaa; }
+
+    nav { background: #444; padding: 10px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #ff9800; }
+
+    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 20px; color: #222; }
+
+    .about, .services, .portfolio, .contact { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); margin-bottom: 40px; }
+    
+    .services ul { list-style: none; padding: 0; }
+    .services li { padding: 10px; background: #eee; margin: 10px 0; border-radius: 5px; }
+
+    .portfolio-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .portfolio-items div { background: #eee; padding: 20px; border-radius: 10px; text-align: center; }
+    .portfolio-items img { width: 100%; border-radius: 10px; }
+
+    form { display: flex; flex-direction: column; }
+    input, textarea { padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+    button { padding: 10px; border: none; background: #ff9800; color: #fff; font-size: 1rem; cursor: pointer; border-radius: 5px; }
+    button:hover { background: #e68900; }
+
+    footer { background: #222; color: #fff; text-align: center; padding: 20px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Neha Pal</h1>
+    <p>Web Designer | Frontend Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <b>Neha Pal</b>, a passionate web designer. I create modern, responsive, and user-friendly websites. I specialize in HTML, CSS, JavaScript, and WordPress. My goal is to help businesses grow online with creative website solutions.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Services</h2>
+    <ul>
+      <li>✔ Business Website Design</li>
+      <li>✔ E-commerce Website Development</li>
+      <li>✔ Landing Page Design</li>
+      <li>✔ Website Redesign & Maintenance</li>
+    </ul>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+    <h2>My Work</h2>
+    <div class="portfolio-items">
+      <div>
+        <img src="https://via.placeholder.com/300x200" alt="Project 1">
+        <p>College Website Design</p>
+      </div>
+      <div>
+        <img src="https://via.placeholder.com/300x200" alt="Project 2">
+        <p>Shopping Website</p>
+      </div>
+      <div>
+        <img src="https://via.placeholder.com/300x200" alt="Project 3">
+        <p>Business Landing Page</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Email: <b>nehapal@example.com</b></p>
+    <p>Phone: <b>+91 8429731292</b></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Neha Pal | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
